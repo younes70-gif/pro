@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Interactive Photo Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="image" style="background-color: #83A5CD; width: 400px; height: 400px; line-height: 400px; text-align: center; color: white; font-size: 1.5em; margin: 20px;">
+        Hover over an image below to display here.
+    </div>
+
+    <img 
+        class="preview" 
+        alt="i'll buy it one day In Sha Allah" 
+        src="1.jpg" 
+        onmouseover="upDate(this)" 
+        onmouseout="undo()"
+    >
+    <img 
+        class="preview" 
+        alt="i'll buy it one day In Sha Allah" 
+        src="2.jpg" 
+        onmouseover="upDate(this)" 
+        onmouseout="undo()"
+    >
+    
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,29 @@
+
+#image {
+  
+    width: 400px;
+    height: 400px; 
+    
+  
+    text-align: center;
+    line-height: 400px; 
+   
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    
+    border: 2px solid black; 
+    margin-bottom: 20px;
+}
+
+
+.preview {
+   
+    width: 100px;
+    height: 100px;
+    
+    
+    cursor: pointer;
+    border: 1px solid gray;
+    margin: 5px;
+}
